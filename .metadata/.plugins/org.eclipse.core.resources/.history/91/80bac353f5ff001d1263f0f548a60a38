@@ -1,0 +1,15 @@
+package ushtrime1;
+import java.util.*;
+public class ntest2 {
+
+	public static void main(String[] args) {
+		TreeSet<String> set=new TreeSet<String>();
+		set.add("ABC");
+		set.add("ABfbh");
+		set.add("CB");
+		set.add("BAC");
+		System.out.println(set);
+
+	}
+
+}

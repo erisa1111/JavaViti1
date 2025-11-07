@@ -1,0 +1,29 @@
+package ushtrime1;
+import java.util.*;
+public class ntest2 {
+
+	public static void main(String[] args) {
+		TreeSet<String> set=new TreeSet<String>();
+		set.add("ABC");
+		set.add("ABfbh");
+		set.add("CB");
+		set.add("BAC");
+		System.out.println(set);
+		Stack<String> st= new Stack<String>();
+		st.push("micheal");
+		st.push("susan");
+		st.push("tom");
+		System.out.println(st);
+		System.out.println(st.pop());
+		System.out.println(st);
+		Queue<String> qu= new LinkedList<>();
+		qu.add("erisa");
+		qu.add("flamur");
+		qu.add("florian");
+		qu.remove();
+		System.out.println(qu);
+		
+
+	}
+
+}

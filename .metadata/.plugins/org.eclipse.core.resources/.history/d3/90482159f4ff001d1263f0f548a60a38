@@ -1,0 +1,14 @@
+package ushtrime1;
+import java.util.*;
+public class ntest2 {
+
+	public static void main(String[] args) {
+		HashSet<String> set=new HashSet<String>();
+		set.add("ABC");
+		set.add("ABD");
+		set.add("ACB");
+		System.out.println(set);
+
+	}
+
+}

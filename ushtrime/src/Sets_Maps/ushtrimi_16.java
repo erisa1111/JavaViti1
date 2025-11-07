@@ -1,0 +1,36 @@
+package Sets_Maps;
+
+//Java program to demonstrate working of LinkedHashMap 
+
+/* Te krijohet nje LinkedHashMap (String, Integer).
+* Te vendosen ne map (one=A, two=B, four=D)
+* Te shfaqen elementet e LinkedHashMap
+* Te shfaqet elementi qe eshte ne qelesin 'one'
+* Te shfaqet madhesia e LinkedHashMap
+* te kontrollohet nese LinkedHashMap eshte e zbrazet
+* Te kontrollohet nese LinkedHashMap e permabne qelsein 'two'
+* Te kontrollohet nese LinkedHashMap e permbane vleren 'A'
+* Te largohet elementi ne qelsein 'one'
+* Te shfaqet LinkedHashMap e perditesuar  */
+
+import java.util.*;
+
+public class ushtrimi_16 {
+	public static void main(String a[]) {
+		LinkedHashMap<String, String> lhm = new LinkedHashMap<String, String>();
+		lhm.put("one", "A");
+		lhm.put("two", "B");
+		lhm.put("four", "D");
+		lhm.put("four", null);
+		System.out.println(lhm);
+
+		System.out.println("Getting value for key 'one': " + lhm.get("one"));
+		System.out.println("Size of the map: " + lhm.size());
+		System.out.println("Is map empty? " + lhm.isEmpty());
+		System.out.println("Contains key 'two'? " + lhm.containsKey("two"));
+		System.out.println("Contains value 'A'? " + lhm.containsValue("A"));
+		System.out.println("delete element 'one': " + lhm.remove("one"));
+		System.out.println(lhm);
+	}
+
+}

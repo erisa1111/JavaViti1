@@ -1,0 +1,13 @@
+package ushtrime1;
+import java.util.*;
+public class ntest2 {
+
+	public static void main(String[] args) {
+		LinkedHashSet<String> set=new LinkedHashSet<String>();
+		set.add("ABC");
+		set.add("ABD");
+		System.out.println(set);
+
+	}
+
+}
